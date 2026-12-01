@@ -34,7 +34,7 @@ Built a Proxmox homelab and ran six projects end to end utilizing Virtual Machin
 | CompTIA A+ | ✅ Held |
 | LPI Linux Essentials | ✅ Held |
 | CompTIA Network+ | ✅ Held |
-| CompTIA Security+ | 🔄 In Progress |
+| CompTIA Security+ | ✅ Held |
 | B.S. Networking & Cloud Computing (WGU) | 🔄 In Progress |
 
 ---
