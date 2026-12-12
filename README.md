@@ -45,8 +45,10 @@ Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Mach
 | Category | Tools / Technologies |
 |---|---|
 | SIEM | Wazuh, Splunk Enterprise |
+| EDR | LimaCharlie (D&R rules, sensor isolation) |
+| SOAR | Shuffle (playbooks, webhooks, Slack/email alerting, REST API automation) |
 | Cloud | AWS (IAM, VPC, Organizations, STS), Terraform |
-| Network Security | OPNsense, Firewall Rules, NAT, VPC Security Groups, 
+| Network Security | OPNsense, Firewall Rules, NAT, VPC Security Groups |
 | OS | Linux (Ubuntu/Debian), Windows Server, Proxmox VE |
 | Auditing | Prowler (CSPM), AWS Config |
 
