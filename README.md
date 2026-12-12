@@ -10,7 +10,7 @@
 
 Prior Aviation Electrician with five years in the Navy, transitioning into cybersecurity/Cloud-Security. 
 
-Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Machines: an EDR + SOAR playbook, a network firewall, two SIEM platforms, cross-account AWS IAM, a full three-tier VPC, and an automated cloud audit. Pursuing a B.S. in Networking & Cloud Computing (AWS) at WGU. 
+Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Machines: an EDR + SOAR playbook, a network firewall, two SIEM platforms, cross-account AWS IAM, a full three-tier VPC, and an automated cloud audit. Pursuing a B.S. in Cloud and Network Engineering (AWS) at WGU. 
 
 ---
 
@@ -36,7 +36,7 @@ Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Mach
 | LPI Linux Essentials | ✅ Held |
 | CompTIA Network+ | ✅ Held |
 | CompTIA Security+ | ✅ Held |
-| B.S. Networking & Cloud Computing (WGU) | 🔄 In Progress |
+| B.S. Cloud and Network Engineering – AWS (WGU) | 🔄 In Progress |
 
 ---
 
