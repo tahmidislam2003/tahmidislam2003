@@ -10,7 +10,7 @@
 
 Prior Aviation Electrician with five years in the Navy, transitioning into cybersecurity/Cloud-Security. 
 
-Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Machines: an EDR + SOAR playbook, a network firewall, two SIEM platforms, cross-account AWS IAM, a full three-tier VPC, and an automated cloud audit. Pursuing a B.S. in Cloud and Network Engineering (AWS) at WGU. 
+Built a Proxmox homelab and ran eight projects end to end utilizing Virtual Machines: a hybrid Active Directory + Entra ID identity lab, an EDR + SOAR playbook, a network firewall, two SIEM platforms, cross-account AWS IAM, a full three-tier VPC, and an automated cloud audit. Pursuing a B.S. in Cloud and Network Engineering (AWS) at WGU. 
 
 ---
 
@@ -18,6 +18,7 @@ Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Mach
 
 | Project | Description | Tech |
 |---|---|---|
+| [Hybrid Identity Lab](https://github.com/tahmidislam2003/hybrid-identity-lab) | On-prem Active Directory synced to Entra ID; dynamic group licensing, Conditional Access (MFA, legacy auth, geo-block), PIM with approval, and a joiner/leaver test | Active Directory, Entra ID, PIM |
 | [SOAR + EDR Lab](https://github.com/tahmidislam2003/soar-edr-lab) | LimaCharlie detects LaZagne credential dumping; a Shuffle playbook alerts Slack and email, then isolates the host after analyst approval | LimaCharlie, Shuffle, Slack |
 | [AWS IAM Cross-Account](https://github.com/tahmidislam2003/aws-iam-cross-account) | Cross-account audit role with ExternalId (confused deputy fix) and MFA enforcement via Terraform | Terraform, AWS IAM |
 | [AWS VPC with Terraform](https://github.com/tahmidislam2003/aws-vpc-terraform) | Three-tier VPC — chained security groups, NACLs, NAT gateway, VPC flow logs to S3 | Terraform, AWS VPC |
@@ -48,6 +49,7 @@ Built a Proxmox homelab and ran seven projects end to end utilizing Virtual Mach
 | EDR | LimaCharlie (D&R rules, sensor isolation) |
 | SOAR | Shuffle (playbooks, webhooks, Slack/email alerting, REST API automation) |
 | Cloud | AWS (IAM, VPC, Organizations, STS), Terraform |
+| Identity | Active Directory, Group Policy, Microsoft Entra ID (Cloud Sync, Conditional Access, PIM) |
 | Network Security | OPNsense, Firewall Rules, NAT, VPC Security Groups |
 | OS | Linux (Ubuntu/Debian), Windows Server, Proxmox VE |
 | Auditing | Prowler (CSPM), AWS Config |
