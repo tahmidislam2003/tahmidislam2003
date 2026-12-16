@@ -18,9 +18,9 @@ Built a Proxmox homelab and ran eight projects end to end utilizing Virtual Mach
 
 | Project | Description | Tech |
 |---|---|---|
-| [Hybrid Identity Lab](https://github.com/tahmidislam2003/hybrid-identity-lab) | On-prem Active Directory synced to Entra ID; dynamic group licensing, Conditional Access (MFA, legacy auth, geo-block), PIM with approval, and a joiner/leaver test | Active Directory, Entra ID, PIM |
 | [SOAR + EDR Lab](https://github.com/tahmidislam2003/soar-edr-lab) | LimaCharlie detects LaZagne credential dumping; a Shuffle playbook alerts Slack and email, then isolates the host after analyst approval | LimaCharlie, Shuffle, Slack |
 | [AWS IAM Cross-Account](https://github.com/tahmidislam2003/aws-iam-cross-account) | Cross-account audit role with ExternalId (confused deputy fix) and MFA enforcement via Terraform | Terraform, AWS IAM |
+| [Active Directory + Entra ID Lab](https://github.com/tahmidislam2003/active-directory-entra-id-lab) | On-prem Active Directory synced to Entra ID; dynamic group licensing, Conditional Access (MFA, legacy auth, geo-block), PIM with approval, and a joiner/leaver test | Active Directory, Entra ID, PIM |
 | [AWS VPC with Terraform](https://github.com/tahmidislam2003/aws-vpc-terraform) | Three-tier VPC — chained security groups, NACLs, NAT gateway, VPC flow logs to S3 | Terraform, AWS VPC |
 | [Splunk SIEM Lab](https://github.com/tahmidislam2003/splunk-siem-lab) | SPL detections for brute force, account creation, and encoded PowerShell with a custom dashboard | Splunk 9.3.1, SPL |
 | [Wazuh SIEM Lab](https://github.com/tahmidislam2003/wazuh-siem-lab) | Wazuh with Windows + Linux agents; three attack sims mapped to MITRE ATT&CK and PCI DSS | Wazuh 4.9, Sysmon |
